@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-03",
+  "compiledNativeAddress": "192.168.1.128",
+  "addressPresentOnHost": true,
+  "source": "Read-only Get-NetIPAddress -AddressFamily IPv4",
+  "virtualLanAndPhoneNotVerified": true,
+  "defaultPortsReservedOnHost": {
+    "api": 53000,
+    "frontend": 53001,
+    "excludedTcpRange": "52990-53089"
+  },
+  "testApiPort": 5400,
+  "portSettingsChanged": false
+}

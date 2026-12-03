@@ -69,6 +69,10 @@ export class BatteryTypeService {
     };
   }
 
+  async prepareFeed(sessionId: string) {
+    return this.feed.next(sessionId, false);
+  }
+
   async findPublished(
     minCapacityMah?: number,
     userId?: number,

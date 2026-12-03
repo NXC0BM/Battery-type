@@ -67,6 +67,12 @@ export class BatteryTypeController {
       throw new BadRequestException("page >=1, limit от 1 до 100");
     const min =
       minCapacityMah !== undefined ? Number(minCapacityMah) : undefined;
+    // The catalogue is the first request on application load, including guests.
+    // Prepare the Redis batch without advancing a previously viewed position.
+    if (req?.session) {
+      req.session.batteryTypeFeedKey ||= req.sessionID;
+      await this.batteryTypeService.prepareFeed(req.session.batteryTypeFeedKey);
+    }
     return this.batteryTypeService.findPublished(
       min,
       req?.session?.userId,

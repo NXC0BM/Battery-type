@@ -56,7 +56,7 @@
     "BatteryTypeDto; 200/400/401/404"
   ],
   [
-    "11",
+    "8",
     "GET",
     "/api/battery_type/descriptions",
     "Справочные описания; не для CLIP",
@@ -64,7 +64,7 @@
     "[{id: integer, description: string}]; 200"
   ],
   [
-    "12",
+    "9",
     "PUT",
     "/api/battery_type/:id/rotation",
     "Callback результата вращения",
@@ -72,7 +72,7 @@
     "BatteryTypeDto; 200/400/401/409"
   ],
   [
-    "8",
+    "10",
     "POST",
     "/api/users/register",
     "Регистрация специалиста",
@@ -80,7 +80,7 @@
     "id: integer; username: string; 201"
   ],
   [
-    "9",
+    "11",
     "POST",
     "/api/users/login",
     "Вход и создание сессии Redis",
@@ -88,7 +88,7 @@
     "id: integer; Set-Cookie; 200/401"
   ],
   [
-    "10",
+    "12",
     "POST",
     "/api/users/logout",
     "Выход и удаление сессии Redis",

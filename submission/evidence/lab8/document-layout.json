@@ -10,5 +10,6 @@
   "testvkr": "Last screenshot predates article update. User accepts title warning; no GUI rerun per explicit no-screen instruction.",
   "docxUnder5MB": true,
   "articleSync": "2606.12664v1 is source [1] in report and the theory question; report pages 7,8,25 and theory page 3 visually reviewed. Title text and TOC page numbers unchanged.",
-  "clipUpdate": "2026-11-25: report32/corrections18/theory6; changed report pages15,29,30,31, corrections16 and theory5 rendered and visually inspected. Title and TOC unchanged."
+  "clipUpdate": "2026-11-25: report32/corrections18/theory6; changed report pages15,29,30,31, corrections16 and theory5 rendered and visually inspected. Title and TOC unchanged.",
+  "lectureAudit": "2026-12-03: report34/corrections18/theory6/calculation1. Technical abstract, 13 matching tasks, source ordering, glossary60, table numbering and TZ roles/methods updated; background PDF review. No GUI TestVKR rerun."
 }
