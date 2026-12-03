@@ -138,10 +138,10 @@ export class BatteryTypeService {
       throw new NotFoundException("Тип аккумулятора не найден");
     if (!row) return null;
     const result = { ...(await this.toDto(row, userId)), ...position };
-    if (next) {
+    if (next && process.env.BATTERY_TYPE_ENABLE_ASYNC !== "false") {
       try {
         const response = await fetch(
-          (process.env.BATTERY_TYPE_ASYNC_URL || "http://127.0.0.1:53002") +
+          (process.env.BATTERY_TYPE_ASYNC_URL || "http://127.0.0.1:5402") +
             "/battery_type/rotation",
           {
             method: "POST",

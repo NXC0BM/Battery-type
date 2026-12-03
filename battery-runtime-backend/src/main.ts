@@ -6,14 +6,19 @@ import { createClient } from 'redis';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
 import { AppModule } from './app.module';
 import { NestExpressApplication } from '@nestjs/platform-express';
+import { appendFileSync } from 'fs';
 import { join } from 'path';
 
 async function bootstrap() {
   const app = await NestFactory.create<NestExpressApplication>(AppModule);
   app.useStaticAssets(join(process.cwd(), 'public'));
 
+  if (process.env.BATTERY_TYPE_NETWORK_LOG) app.use((req, res, next) => {
+    if (req.path.startsWith('/api/battery_type')) res.once('finish', () => appendFileSync(process.env.BATTERY_TYPE_NETWORK_LOG!, JSON.stringify({at:new Date().toISOString(),method:req.method,path:req.path,remoteAddress:req.socket.remoteAddress,remotePort:req.socket.remotePort,localPort:req.socket.localPort,userAgent:req.headers['user-agent'],status:res.statusCode})+'\n'));
+    next();
+  });
   app.setGlobalPrefix('api');
-  app.enableCors({origin: (process.env.BATTERY_TYPE_FRONTEND_ORIGINS || 'http://localhost:53001,http://127.0.0.1:53001,tauri://localhost,http://tauri.localhost').split(','),credentials:true});
+  app.enableCors({origin: (process.env.BATTERY_TYPE_FRONTEND_ORIGINS || 'https://localhost:5401,https://127.0.0.1:5401,http://localhost:5401,http://127.0.0.1:5401,tauri://localhost,http://tauri.localhost,https://tauri.localhost').split(','),credentials:true});
   app.useGlobalPipes(
     new ValidationPipe({
       whitelist: true,
@@ -43,7 +48,7 @@ async function bootstrap() {
   const document = SwaggerModule.createDocument(app, config);
   SwaggerModule.setup('api/docs', app, document);
 
-  await app.listen(Number(process.env.PORT || 3000), '0.0.0.0');
-  console.log(`battery_type API: http://127.0.0.1:${process.env.PORT || 3000}/api/docs`);
+  await app.listen(Number(process.env.PORT || 5400), '0.0.0.0');
+  console.log(`battery_type API: http://127.0.0.1:${process.env.PORT || 5400}/api/docs`);
 }
 bootstrap();
