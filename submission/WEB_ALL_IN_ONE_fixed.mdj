@@ -11351,1150 +11351,1210 @@
           "ownedViews": [
             {
               "_type": "UMLNodeView",
-              "_id": "LAB8EXT0000004",
+              "_id": "BATDEP2026120300002",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000003"
+                "$ref": "BATDEP2026120300001"
               },
-              "left": 50,
-              "top": 130,
-              "width": 420,
-              "height": 110,
+              "left": 30,
+              "top": 90,
+              "width": 1030,
+              "height": 760,
               "font": "Arial;16;0",
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "LAB8EXT0000005",
+                  "_id": "BATDEP2026120300003",
                   "_parent": {
-                    "$ref": "LAB8EXT0000004"
+                    "$ref": "BATDEP2026120300002"
                   },
                   "model": {
-                    "$ref": "LAB8EXT0000003"
+                    "$ref": "BATDEP2026120300001"
                   },
-                  "left": 50,
-                  "top": 130,
-                  "width": 420,
-                  "height": 110,
+                  "left": 30,
+                  "top": 90,
+                  "width": 1030,
+                  "height": 40,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000006",
+                      "_id": "BATDEP2026120300004",
                       "_parent": {
-                        "$ref": "LAB8EXT0000005"
+                        "$ref": "BATDEP2026120300003"
                       },
-                      "text": "Браузер React / PWA",
-                      "left": 55,
-                      "top": 150,
-                      "width": 410,
+                      "text": "Устройство 1 — Windows 10/11",
+                      "left": 38,
+                      "top": 98,
+                      "width": 1014,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": true
+                      "visible": true,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000007",
+                      "_id": "BATDEP2026120300005",
                       "_parent": {
-                        "$ref": "LAB8EXT0000005"
+                        "$ref": "BATDEP2026120300003"
                       },
                       "text": "",
-                      "left": 55,
-                      "top": 150,
-                      "width": 410,
+                      "left": 38,
+                      "top": 98,
+                      "width": 1014,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000008",
+                      "_id": "BATDEP2026120300006",
                       "_parent": {
-                        "$ref": "LAB8EXT0000005"
+                        "$ref": "BATDEP2026120300003"
                       },
                       "text": "",
-                      "left": 55,
-                      "top": 150,
-                      "width": 410,
+                      "left": 38,
+                      "top": 98,
+                      "width": 1014,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000009",
+                      "_id": "BATDEP2026120300007",
                       "_parent": {
-                        "$ref": "LAB8EXT0000005"
+                        "$ref": "BATDEP2026120300003"
                       },
                       "text": "",
-                      "left": 55,
-                      "top": 150,
-                      "width": 410,
+                      "left": 38,
+                      "top": 98,
+                      "width": 1014,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "LAB8EXT0000006"
+                    "$ref": "BATDEP2026120300004"
                   },
                   "stereotypeLabel": {
-                    "$ref": "LAB8EXT0000007"
+                    "$ref": "BATDEP2026120300005"
                   },
                   "namespaceLabel": {
-                    "$ref": "LAB8EXT0000008"
+                    "$ref": "BATDEP2026120300006"
                   },
                   "propertyLabel": {
-                    "$ref": "LAB8EXT0000009"
+                    "$ref": "BATDEP2026120300007"
                   }
                 }
               ],
               "nameCompartment": {
-                "$ref": "LAB8EXT0000005"
-              }
+                "$ref": "BATDEP2026120300003"
+              },
+              "containedViews": [
+                {
+                  "$ref": "BATDEP2026120300009"
+                },
+                {
+                  "$ref": "BATDEP2026120300016"
+                },
+                {
+                  "$ref": "BATDEP2026120300023"
+                },
+                {
+                  "$ref": "BATDEP2026120300030"
+                }
+              ]
             },
             {
-              "_type": "UMLNodeView",
-              "_id": "LAB8EXT0000011",
+              "_type": "UMLComponentView",
+              "_id": "BATDEP2026120300009",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000010"
+                "$ref": "BATDEP2026120300008"
               },
-              "left": 50,
-              "top": 350,
-              "width": 420,
-              "height": 110,
+              "left": 65,
+              "top": 195,
+              "width": 465,
+              "height": 170,
               "font": "Arial;16;0",
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "LAB8EXT0000012",
+                  "_id": "BATDEP2026120300010",
                   "_parent": {
-                    "$ref": "LAB8EXT0000011"
+                    "$ref": "BATDEP2026120300009"
                   },
                   "model": {
-                    "$ref": "LAB8EXT0000010"
+                    "$ref": "BATDEP2026120300008"
                   },
-                  "left": 50,
-                  "top": 350,
-                  "width": 420,
-                  "height": 110,
+                  "left": 65,
+                  "top": 195,
+                  "width": 465,
+                  "height": 40,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000013",
+                      "_id": "BATDEP2026120300011",
                       "_parent": {
-                        "$ref": "LAB8EXT0000012"
+                        "$ref": "BATDEP2026120300010"
                       },
-                      "text": "Tauri + CLIP Web Worker",
-                      "left": 55,
-                      "top": 370,
-                      "width": 410,
+                      "text": "Vite HTTPS reverse proxy",
+                      "left": 73,
+                      "top": 203,
+                      "width": 449,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": true
+                      "visible": true,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000014",
+                      "_id": "BATDEP2026120300012",
                       "_parent": {
-                        "$ref": "LAB8EXT0000012"
+                        "$ref": "BATDEP2026120300010"
                       },
                       "text": "",
-                      "left": 55,
-                      "top": 370,
-                      "width": 410,
+                      "left": 73,
+                      "top": 203,
+                      "width": 449,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000015",
+                      "_id": "BATDEP2026120300013",
                       "_parent": {
-                        "$ref": "LAB8EXT0000012"
+                        "$ref": "BATDEP2026120300010"
                       },
                       "text": "",
-                      "left": 55,
-                      "top": 370,
-                      "width": 410,
+                      "left": 73,
+                      "top": 203,
+                      "width": 449,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000016",
+                      "_id": "BATDEP2026120300014",
                       "_parent": {
-                        "$ref": "LAB8EXT0000012"
+                        "$ref": "BATDEP2026120300010"
                       },
                       "text": "",
-                      "left": 55,
-                      "top": 370,
-                      "width": 410,
+                      "left": 73,
+                      "top": 203,
+                      "width": 449,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "LAB8EXT0000013"
+                    "$ref": "BATDEP2026120300011"
                   },
                   "stereotypeLabel": {
-                    "$ref": "LAB8EXT0000014"
+                    "$ref": "BATDEP2026120300012"
                   },
                   "namespaceLabel": {
-                    "$ref": "LAB8EXT0000015"
+                    "$ref": "BATDEP2026120300013"
                   },
                   "propertyLabel": {
-                    "$ref": "LAB8EXT0000016"
+                    "$ref": "BATDEP2026120300014"
                   }
                 }
               ],
               "nameCompartment": {
-                "$ref": "LAB8EXT0000012"
+                "$ref": "BATDEP2026120300010"
+              },
+              "containerView": {
+                "$ref": "BATDEP2026120300002"
               }
             },
             {
-              "_type": "UMLNodeView",
-              "_id": "LAB8EXT0000018",
+              "_type": "UMLComponentView",
+              "_id": "BATDEP2026120300016",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000017"
+                "$ref": "BATDEP2026120300015"
               },
-              "left": 650,
+              "left": 560,
+              "top": 195,
+              "width": 460,
+              "height": 170,
+              "font": "Arial;16;0",
+              "subViews": [
+                {
+                  "_type": "UMLNameCompartmentView",
+                  "_id": "BATDEP2026120300017",
+                  "_parent": {
+                    "$ref": "BATDEP2026120300016"
+                  },
+                  "model": {
+                    "$ref": "BATDEP2026120300015"
+                  },
+                  "left": 560,
+                  "top": 195,
+                  "width": 460,
+                  "height": 40,
+                  "subViews": [
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300018",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300017"
+                      },
+                      "text": "Node.js / NestJS API",
+                      "left": 568,
+                      "top": 203,
+                      "width": 444,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": true,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300019",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300017"
+                      },
+                      "text": "",
+                      "left": 568,
+                      "top": 203,
+                      "width": 444,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300020",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300017"
+                      },
+                      "text": "",
+                      "left": 568,
+                      "top": 203,
+                      "width": 444,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300021",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300017"
+                      },
+                      "text": "",
+                      "left": 568,
+                      "top": 203,
+                      "width": 444,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    }
+                  ],
+                  "nameLabel": {
+                    "$ref": "BATDEP2026120300018"
+                  },
+                  "stereotypeLabel": {
+                    "$ref": "BATDEP2026120300019"
+                  },
+                  "namespaceLabel": {
+                    "$ref": "BATDEP2026120300020"
+                  },
+                  "propertyLabel": {
+                    "$ref": "BATDEP2026120300021"
+                  }
+                }
+              ],
+              "nameCompartment": {
+                "$ref": "BATDEP2026120300017"
+              },
+              "containerView": {
+                "$ref": "BATDEP2026120300002"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "BATDEP2026120300023",
+              "_parent": {
+                "$ref": "LAB8EXT0000002"
+              },
+              "model": {
+                "$ref": "BATDEP2026120300022"
+              },
+              "left": 65,
+              "top": 460,
+              "width": 465,
+              "height": 170,
+              "font": "Arial;16;0",
+              "subViews": [
+                {
+                  "_type": "UMLNameCompartmentView",
+                  "_id": "BATDEP2026120300024",
+                  "_parent": {
+                    "$ref": "BATDEP2026120300023"
+                  },
+                  "model": {
+                    "$ref": "BATDEP2026120300022"
+                  },
+                  "left": 65,
+                  "top": 460,
+                  "width": 465,
+                  "height": 40,
+                  "subViews": [
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300025",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300024"
+                      },
+                      "text": "Tauri / WebView2 / CLIP",
+                      "left": 73,
+                      "top": 468,
+                      "width": 449,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": true,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300026",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300024"
+                      },
+                      "text": "",
+                      "left": 73,
+                      "top": 468,
+                      "width": 449,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300027",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300024"
+                      },
+                      "text": "",
+                      "left": 73,
+                      "top": 468,
+                      "width": 449,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300028",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300024"
+                      },
+                      "text": "",
+                      "left": 73,
+                      "top": 468,
+                      "width": 449,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    }
+                  ],
+                  "nameLabel": {
+                    "$ref": "BATDEP2026120300025"
+                  },
+                  "stereotypeLabel": {
+                    "$ref": "BATDEP2026120300026"
+                  },
+                  "namespaceLabel": {
+                    "$ref": "BATDEP2026120300027"
+                  },
+                  "propertyLabel": {
+                    "$ref": "BATDEP2026120300028"
+                  }
+                }
+              ],
+              "nameCompartment": {
+                "$ref": "BATDEP2026120300024"
+              },
+              "containerView": {
+                "$ref": "BATDEP2026120300002"
+              }
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "BATDEP2026120300030",
+              "_parent": {
+                "$ref": "LAB8EXT0000002"
+              },
+              "model": {
+                "$ref": "BATDEP2026120300029"
+              },
+              "left": 560,
+              "top": 460,
+              "width": 460,
+              "height": 170,
+              "font": "Arial;16;0",
+              "subViews": [
+                {
+                  "_type": "UMLNameCompartmentView",
+                  "_id": "BATDEP2026120300031",
+                  "_parent": {
+                    "$ref": "BATDEP2026120300030"
+                  },
+                  "model": {
+                    "$ref": "BATDEP2026120300029"
+                  },
+                  "left": 560,
+                  "top": 460,
+                  "width": 460,
+                  "height": 40,
+                  "subViews": [
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300032",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300031"
+                      },
+                      "text": "Python asyncio",
+                      "left": 568,
+                      "top": 468,
+                      "width": 444,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": true,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300033",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300031"
+                      },
+                      "text": "",
+                      "left": 568,
+                      "top": 468,
+                      "width": 444,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300034",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300031"
+                      },
+                      "text": "",
+                      "left": 568,
+                      "top": 468,
+                      "width": 444,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300035",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300031"
+                      },
+                      "text": "",
+                      "left": 568,
+                      "top": 468,
+                      "width": 444,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    }
+                  ],
+                  "nameLabel": {
+                    "$ref": "BATDEP2026120300032"
+                  },
+                  "stereotypeLabel": {
+                    "$ref": "BATDEP2026120300033"
+                  },
+                  "namespaceLabel": {
+                    "$ref": "BATDEP2026120300034"
+                  },
+                  "propertyLabel": {
+                    "$ref": "BATDEP2026120300035"
+                  }
+                }
+              ],
+              "nameCompartment": {
+                "$ref": "BATDEP2026120300031"
+              },
+              "containerView": {
+                "$ref": "BATDEP2026120300002"
+              }
+            },
+            {
+              "_type": "UMLNodeView",
+              "_id": "BATDEP2026120300037",
+              "_parent": {
+                "$ref": "LAB8EXT0000002"
+              },
+              "model": {
+                "$ref": "BATDEP2026120300036"
+              },
+              "left": 1120,
+              "top": 90,
+              "width": 650,
+              "height": 760,
+              "font": "Arial;16;0",
+              "subViews": [
+                {
+                  "_type": "UMLNameCompartmentView",
+                  "_id": "BATDEP2026120300038",
+                  "_parent": {
+                    "$ref": "BATDEP2026120300037"
+                  },
+                  "model": {
+                    "$ref": "BATDEP2026120300036"
+                  },
+                  "left": 1120,
+                  "top": 90,
+                  "width": 650,
+                  "height": 40,
+                  "subViews": [
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300039",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300038"
+                      },
+                      "text": "Linux VM — WSL2 / Docker",
+                      "left": 1128,
+                      "top": 98,
+                      "width": 634,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": true,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300040",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300038"
+                      },
+                      "text": "",
+                      "left": 1128,
+                      "top": 98,
+                      "width": 634,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300041",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300038"
+                      },
+                      "text": "",
+                      "left": 1128,
+                      "top": 98,
+                      "width": 634,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    },
+                    {
+                      "_type": "LabelView",
+                      "_id": "BATDEP2026120300042",
+                      "_parent": {
+                        "$ref": "BATDEP2026120300038"
+                      },
+                      "text": "",
+                      "left": 1128,
+                      "top": 98,
+                      "width": 634,
+                      "height": 30,
+                      "font": "Arial;16;0",
+                      "visible": false,
+                      "horizontalAlignment": 2
+                    }
+                  ],
+                  "nameLabel": {
+                    "$ref": "BATDEP2026120300039"
+                  },
+                  "stereotypeLabel": {
+                    "$ref": "BATDEP2026120300040"
+                  },
+                  "namespaceLabel": {
+                    "$ref": "BATDEP2026120300041"
+                  },
+                  "propertyLabel": {
+                    "$ref": "BATDEP2026120300042"
+                  }
+                }
+              ],
+              "nameCompartment": {
+                "$ref": "BATDEP2026120300038"
+              },
+              "containedViews": [
+                {
+                  "$ref": "BATDEP2026120300044"
+                },
+                {
+                  "$ref": "BATDEP2026120300051"
+                }
+              ]
+            },
+            {
+              "_type": "UMLComponentView",
+              "_id": "BATDEP2026120300044",
+              "_parent": {
+                "$ref": "LAB8EXT0000002"
+              },
+              "model": {
+                "$ref": "BATDEP2026120300043"
+              },
+              "left": 1150,
               "top": 240,
-              "width": 450,
-              "height": 130,
+              "width": 590,
+              "height": 160,
               "font": "Arial;16;0",
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "LAB8EXT0000019",
+                  "_id": "BATDEP2026120300045",
                   "_parent": {
-                    "$ref": "LAB8EXT0000018"
+                    "$ref": "BATDEP2026120300044"
                   },
                   "model": {
-                    "$ref": "LAB8EXT0000017"
+                    "$ref": "BATDEP2026120300043"
                   },
-                  "left": 650,
+                  "left": 1150,
                   "top": 240,
-                  "width": 450,
-                  "height": 130,
+                  "width": 590,
+                  "height": 40,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000020",
+                      "_id": "BATDEP2026120300046",
                       "_parent": {
-                        "$ref": "LAB8EXT0000019"
+                        "$ref": "BATDEP2026120300045"
                       },
-                      "text": "NestJS API :53000",
-                      "left": 655,
-                      "top": 260,
-                      "width": 440,
+                      "text": "TCP-прокси проверки Tauri",
+                      "left": 1158,
+                      "top": 248,
+                      "width": 574,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": true
+                      "visible": true,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000021",
+                      "_id": "BATDEP2026120300047",
                       "_parent": {
-                        "$ref": "LAB8EXT0000019"
+                        "$ref": "BATDEP2026120300045"
                       },
                       "text": "",
-                      "left": 655,
-                      "top": 260,
-                      "width": 440,
+                      "left": 1158,
+                      "top": 248,
+                      "width": 574,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000022",
+                      "_id": "BATDEP2026120300048",
                       "_parent": {
-                        "$ref": "LAB8EXT0000019"
+                        "$ref": "BATDEP2026120300045"
                       },
                       "text": "",
-                      "left": 655,
-                      "top": 260,
-                      "width": 440,
+                      "left": 1158,
+                      "top": 248,
+                      "width": 574,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000023",
+                      "_id": "BATDEP2026120300049",
                       "_parent": {
-                        "$ref": "LAB8EXT0000019"
+                        "$ref": "BATDEP2026120300045"
                       },
                       "text": "",
-                      "left": 655,
-                      "top": 260,
-                      "width": 440,
+                      "left": 1158,
+                      "top": 248,
+                      "width": 574,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "LAB8EXT0000020"
+                    "$ref": "BATDEP2026120300046"
                   },
                   "stereotypeLabel": {
-                    "$ref": "LAB8EXT0000021"
+                    "$ref": "BATDEP2026120300047"
                   },
                   "namespaceLabel": {
-                    "$ref": "LAB8EXT0000022"
+                    "$ref": "BATDEP2026120300048"
                   },
                   "propertyLabel": {
-                    "$ref": "LAB8EXT0000023"
+                    "$ref": "BATDEP2026120300049"
                   }
                 }
               ],
               "nameCompartment": {
-                "$ref": "LAB8EXT0000019"
+                "$ref": "BATDEP2026120300045"
+              },
+              "containerView": {
+                "$ref": "BATDEP2026120300037"
               }
             },
             {
-              "_type": "UMLNodeView",
-              "_id": "LAB8EXT0000025",
+              "_type": "UMLComponentView",
+              "_id": "BATDEP2026120300051",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000024"
+                "$ref": "BATDEP2026120300050"
               },
-              "left": 650,
-              "top": 580,
-              "width": 450,
-              "height": 110,
+              "left": 1150,
+              "top": 505,
+              "width": 590,
+              "height": 200,
               "font": "Arial;16;0",
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "LAB8EXT0000026",
+                  "_id": "BATDEP2026120300052",
                   "_parent": {
-                    "$ref": "LAB8EXT0000025"
+                    "$ref": "BATDEP2026120300051"
                   },
                   "model": {
-                    "$ref": "LAB8EXT0000024"
+                    "$ref": "BATDEP2026120300050"
                   },
-                  "left": 650,
-                  "top": 580,
-                  "width": 450,
-                  "height": 110,
+                  "left": 1150,
+                  "top": 505,
+                  "width": 590,
+                  "height": 40,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000027",
+                      "_id": "BATDEP2026120300053",
                       "_parent": {
-                        "$ref": "LAB8EXT0000026"
+                        "$ref": "BATDEP2026120300052"
                       },
-                      "text": "Python asyncio :53002",
-                      "left": 655,
-                      "top": 600,
-                      "width": 440,
+                      "text": "Контейнеры хранения",
+                      "left": 1158,
+                      "top": 513,
+                      "width": 574,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": true
+                      "visible": true,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000028",
+                      "_id": "BATDEP2026120300054",
                       "_parent": {
-                        "$ref": "LAB8EXT0000026"
+                        "$ref": "BATDEP2026120300052"
                       },
                       "text": "",
-                      "left": 655,
-                      "top": 600,
-                      "width": 440,
+                      "left": 1158,
+                      "top": 513,
+                      "width": 574,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000029",
+                      "_id": "BATDEP2026120300055",
                       "_parent": {
-                        "$ref": "LAB8EXT0000026"
+                        "$ref": "BATDEP2026120300052"
                       },
                       "text": "",
-                      "left": 655,
-                      "top": 600,
-                      "width": 440,
+                      "left": 1158,
+                      "top": 513,
+                      "width": 574,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000030",
+                      "_id": "BATDEP2026120300056",
                       "_parent": {
-                        "$ref": "LAB8EXT0000026"
+                        "$ref": "BATDEP2026120300052"
                       },
                       "text": "",
-                      "left": 655,
-                      "top": 600,
-                      "width": 440,
+                      "left": 1158,
+                      "top": 513,
+                      "width": 574,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "LAB8EXT0000027"
+                    "$ref": "BATDEP2026120300053"
                   },
                   "stereotypeLabel": {
-                    "$ref": "LAB8EXT0000028"
+                    "$ref": "BATDEP2026120300054"
                   },
                   "namespaceLabel": {
-                    "$ref": "LAB8EXT0000029"
+                    "$ref": "BATDEP2026120300055"
                   },
                   "propertyLabel": {
-                    "$ref": "LAB8EXT0000030"
+                    "$ref": "BATDEP2026120300056"
                   }
                 }
               ],
               "nameCompartment": {
-                "$ref": "LAB8EXT0000026"
+                "$ref": "BATDEP2026120300052"
+              },
+              "containerView": {
+                "$ref": "BATDEP2026120300037"
               }
             },
             {
               "_type": "UMLNodeView",
-              "_id": "LAB8EXT0000032",
+              "_id": "BATDEP2026120300058",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000031"
+                "$ref": "BATDEP2026120300057"
               },
-              "left": 1170,
-              "top": 130,
-              "width": 390,
-              "height": 110,
+              "left": 30,
+              "top": 940,
+              "width": 1030,
+              "height": 160,
               "font": "Arial;16;0",
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "LAB8EXT0000033",
+                  "_id": "BATDEP2026120300059",
                   "_parent": {
-                    "$ref": "LAB8EXT0000032"
+                    "$ref": "BATDEP2026120300058"
                   },
                   "model": {
-                    "$ref": "LAB8EXT0000031"
+                    "$ref": "BATDEP2026120300057"
                   },
-                  "left": 1170,
-                  "top": 130,
-                  "width": 390,
-                  "height": 110,
+                  "left": 30,
+                  "top": 940,
+                  "width": 1030,
+                  "height": 40,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000034",
+                      "_id": "BATDEP2026120300060",
                       "_parent": {
-                        "$ref": "LAB8EXT0000033"
+                        "$ref": "BATDEP2026120300059"
                       },
-                      "text": "PostgreSQL 16 :55432",
-                      "left": 1175,
-                      "top": 150,
-                      "width": 380,
+                      "text": "Устройство 2 — мобильный клиент",
+                      "left": 38,
+                      "top": 948,
+                      "width": 1014,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": true
+                      "visible": true,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000035",
+                      "_id": "BATDEP2026120300061",
                       "_parent": {
-                        "$ref": "LAB8EXT0000033"
+                        "$ref": "BATDEP2026120300059"
                       },
                       "text": "",
-                      "left": 1175,
-                      "top": 150,
-                      "width": 380,
+                      "left": 38,
+                      "top": 948,
+                      "width": 1014,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000036",
+                      "_id": "BATDEP2026120300062",
                       "_parent": {
-                        "$ref": "LAB8EXT0000033"
+                        "$ref": "BATDEP2026120300059"
                       },
                       "text": "",
-                      "left": 1175,
-                      "top": 150,
-                      "width": 380,
+                      "left": 38,
+                      "top": 948,
+                      "width": 1014,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000037",
+                      "_id": "BATDEP2026120300063",
                       "_parent": {
-                        "$ref": "LAB8EXT0000033"
+                        "$ref": "BATDEP2026120300059"
                       },
                       "text": "",
-                      "left": 1175,
-                      "top": 150,
-                      "width": 380,
+                      "left": 38,
+                      "top": 948,
+                      "width": 1014,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "LAB8EXT0000034"
+                    "$ref": "BATDEP2026120300060"
                   },
                   "stereotypeLabel": {
-                    "$ref": "LAB8EXT0000035"
+                    "$ref": "BATDEP2026120300061"
                   },
                   "namespaceLabel": {
-                    "$ref": "LAB8EXT0000036"
+                    "$ref": "BATDEP2026120300062"
                   },
                   "propertyLabel": {
-                    "$ref": "LAB8EXT0000037"
+                    "$ref": "BATDEP2026120300063"
                   }
                 }
               ],
               "nameCompartment": {
-                "$ref": "LAB8EXT0000033"
+                "$ref": "BATDEP2026120300059"
               }
             },
             {
               "_type": "UMLNodeView",
-              "_id": "LAB8EXT0000039",
+              "_id": "BATDEP2026120300065",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000038"
+                "$ref": "BATDEP2026120300064"
               },
-              "left": 1170,
-              "top": 360,
-              "width": 390,
-              "height": 110,
+              "left": 1120,
+              "top": 940,
+              "width": 650,
+              "height": 160,
               "font": "Arial;16;0",
               "subViews": [
                 {
                   "_type": "UMLNameCompartmentView",
-                  "_id": "LAB8EXT0000040",
+                  "_id": "BATDEP2026120300066",
                   "_parent": {
-                    "$ref": "LAB8EXT0000039"
+                    "$ref": "BATDEP2026120300065"
                   },
                   "model": {
-                    "$ref": "LAB8EXT0000038"
+                    "$ref": "BATDEP2026120300064"
                   },
-                  "left": 1170,
-                  "top": 360,
-                  "width": 390,
-                  "height": 110,
+                  "left": 1120,
+                  "top": 940,
+                  "width": 650,
+                  "height": 40,
                   "subViews": [
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000041",
+                      "_id": "BATDEP2026120300067",
                       "_parent": {
-                        "$ref": "LAB8EXT0000040"
+                        "$ref": "BATDEP2026120300066"
                       },
-                      "text": "Redis 7 :56379",
-                      "left": 1175,
-                      "top": 380,
-                      "width": 380,
+                      "text": "Внешние HTTPS-сервисы",
+                      "left": 1128,
+                      "top": 948,
+                      "width": 634,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": true
+                      "visible": true,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000042",
+                      "_id": "BATDEP2026120300068",
                       "_parent": {
-                        "$ref": "LAB8EXT0000040"
+                        "$ref": "BATDEP2026120300066"
                       },
                       "text": "",
-                      "left": 1175,
-                      "top": 380,
-                      "width": 380,
+                      "left": 1128,
+                      "top": 948,
+                      "width": 634,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000043",
+                      "_id": "BATDEP2026120300069",
                       "_parent": {
-                        "$ref": "LAB8EXT0000040"
+                        "$ref": "BATDEP2026120300066"
                       },
                       "text": "",
-                      "left": 1175,
-                      "top": 380,
-                      "width": 380,
+                      "left": 1128,
+                      "top": 948,
+                      "width": 634,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     },
                     {
                       "_type": "LabelView",
-                      "_id": "LAB8EXT0000044",
+                      "_id": "BATDEP2026120300070",
                       "_parent": {
-                        "$ref": "LAB8EXT0000040"
+                        "$ref": "BATDEP2026120300066"
                       },
                       "text": "",
-                      "left": 1175,
-                      "top": 380,
-                      "width": 380,
+                      "left": 1128,
+                      "top": 948,
+                      "width": 634,
                       "height": 30,
                       "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
+                      "visible": false,
+                      "horizontalAlignment": 2
                     }
                   ],
                   "nameLabel": {
-                    "$ref": "LAB8EXT0000041"
+                    "$ref": "BATDEP2026120300067"
                   },
                   "stereotypeLabel": {
-                    "$ref": "LAB8EXT0000042"
+                    "$ref": "BATDEP2026120300068"
                   },
                   "namespaceLabel": {
-                    "$ref": "LAB8EXT0000043"
+                    "$ref": "BATDEP2026120300069"
                   },
                   "propertyLabel": {
-                    "$ref": "LAB8EXT0000044"
+                    "$ref": "BATDEP2026120300070"
                   }
                 }
               ],
               "nameCompartment": {
-                "$ref": "LAB8EXT0000040"
-              }
-            },
-            {
-              "_type": "UMLNodeView",
-              "_id": "LAB8EXT0000046",
-              "_parent": {
-                "$ref": "LAB8EXT0000002"
-              },
-              "model": {
-                "$ref": "LAB8EXT0000045"
-              },
-              "left": 1170,
-              "top": 590,
-              "width": 390,
-              "height": 110,
-              "font": "Arial;16;0",
-              "subViews": [
-                {
-                  "_type": "UMLNameCompartmentView",
-                  "_id": "LAB8EXT0000047",
-                  "_parent": {
-                    "$ref": "LAB8EXT0000046"
-                  },
-                  "model": {
-                    "$ref": "LAB8EXT0000045"
-                  },
-                  "left": 1170,
-                  "top": 590,
-                  "width": 390,
-                  "height": 110,
-                  "subViews": [
-                    {
-                      "_type": "LabelView",
-                      "_id": "LAB8EXT0000048",
-                      "_parent": {
-                        "$ref": "LAB8EXT0000047"
-                      },
-                      "text": "MinIO :59000",
-                      "left": 1175,
-                      "top": 610,
-                      "width": 380,
-                      "height": 30,
-                      "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": true
-                    },
-                    {
-                      "_type": "LabelView",
-                      "_id": "LAB8EXT0000049",
-                      "_parent": {
-                        "$ref": "LAB8EXT0000047"
-                      },
-                      "text": "",
-                      "left": 1175,
-                      "top": 610,
-                      "width": 380,
-                      "height": 30,
-                      "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
-                    },
-                    {
-                      "_type": "LabelView",
-                      "_id": "LAB8EXT0000050",
-                      "_parent": {
-                        "$ref": "LAB8EXT0000047"
-                      },
-                      "text": "",
-                      "left": 1175,
-                      "top": 610,
-                      "width": 380,
-                      "height": 30,
-                      "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
-                    },
-                    {
-                      "_type": "LabelView",
-                      "_id": "LAB8EXT0000051",
-                      "_parent": {
-                        "$ref": "LAB8EXT0000047"
-                      },
-                      "text": "",
-                      "left": 1175,
-                      "top": 610,
-                      "width": 380,
-                      "height": 30,
-                      "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
-                    }
-                  ],
-                  "nameLabel": {
-                    "$ref": "LAB8EXT0000048"
-                  },
-                  "stereotypeLabel": {
-                    "$ref": "LAB8EXT0000049"
-                  },
-                  "namespaceLabel": {
-                    "$ref": "LAB8EXT0000050"
-                  },
-                  "propertyLabel": {
-                    "$ref": "LAB8EXT0000051"
-                  }
-                }
-              ],
-              "nameCompartment": {
-                "$ref": "LAB8EXT0000047"
-              }
-            },
-            {
-              "_type": "UMLNodeView",
-              "_id": "LAB8EXT0000053",
-              "_parent": {
-                "$ref": "LAB8EXT0000002"
-              },
-              "model": {
-                "$ref": "LAB8EXT0000052"
-              },
-              "left": 50,
-              "top": 770,
-              "width": 450,
-              "height": 110,
-              "font": "Arial;16;0",
-              "subViews": [
-                {
-                  "_type": "UMLNameCompartmentView",
-                  "_id": "LAB8EXT0000054",
-                  "_parent": {
-                    "$ref": "LAB8EXT0000053"
-                  },
-                  "model": {
-                    "$ref": "LAB8EXT0000052"
-                  },
-                  "left": 50,
-                  "top": 770,
-                  "width": 450,
-                  "height": 110,
-                  "subViews": [
-                    {
-                      "_type": "LabelView",
-                      "_id": "LAB8EXT0000055",
-                      "_parent": {
-                        "$ref": "LAB8EXT0000054"
-                      },
-                      "text": "Hugging Face модели CLIP",
-                      "left": 55,
-                      "top": 790,
-                      "width": 440,
-                      "height": 30,
-                      "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": true
-                    },
-                    {
-                      "_type": "LabelView",
-                      "_id": "LAB8EXT0000056",
-                      "_parent": {
-                        "$ref": "LAB8EXT0000054"
-                      },
-                      "text": "",
-                      "left": 55,
-                      "top": 790,
-                      "width": 440,
-                      "height": 30,
-                      "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
-                    },
-                    {
-                      "_type": "LabelView",
-                      "_id": "LAB8EXT0000057",
-                      "_parent": {
-                        "$ref": "LAB8EXT0000054"
-                      },
-                      "text": "",
-                      "left": 55,
-                      "top": 790,
-                      "width": 440,
-                      "height": 30,
-                      "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
-                    },
-                    {
-                      "_type": "LabelView",
-                      "_id": "LAB8EXT0000058",
-                      "_parent": {
-                        "$ref": "LAB8EXT0000054"
-                      },
-                      "text": "",
-                      "left": 55,
-                      "top": 790,
-                      "width": 440,
-                      "height": 30,
-                      "font": "Arial;16;0",
-                      "horizontalAlignment": 2,
-                      "visible": false
-                    }
-                  ],
-                  "nameLabel": {
-                    "$ref": "LAB8EXT0000055"
-                  },
-                  "stereotypeLabel": {
-                    "$ref": "LAB8EXT0000056"
-                  },
-                  "namespaceLabel": {
-                    "$ref": "LAB8EXT0000057"
-                  },
-                  "propertyLabel": {
-                    "$ref": "LAB8EXT0000058"
-                  }
-                }
-              ],
-              "nameCompartment": {
-                "$ref": "LAB8EXT0000054"
+                "$ref": "BATDEP2026120300066"
               }
             },
             {
               "_type": "UMLDependencyView",
-              "_id": "LAB8EXT0000060",
+              "_id": "BATDEP2026120300072",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000059"
+                "$ref": "BATDEP2026120300071"
               },
               "tail": {
-                "$ref": "LAB8EXT0000004"
+                "$ref": "BATDEP2026120300009"
               },
               "head": {
-                "$ref": "LAB8EXT0000018"
+                "$ref": "BATDEP2026120300016"
               },
-              "points": "470:180;650:280"
+              "points": "530:290;560:290"
             },
             {
               "_type": "UMLDependencyView",
-              "_id": "LAB8EXT0000062",
+              "_id": "BATDEP2026120300074",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000061"
+                "$ref": "BATDEP2026120300073"
               },
               "tail": {
-                "$ref": "LAB8EXT0000011"
+                "$ref": "BATDEP2026120300016"
               },
               "head": {
-                "$ref": "LAB8EXT0000018"
+                "$ref": "BATDEP2026120300030"
               },
-              "points": "470:405;650:325"
+              "points": "800:365;800:460"
             },
             {
               "_type": "UMLDependencyView",
-              "_id": "LAB8EXT0000064",
+              "_id": "BATDEP2026120300076",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000063"
+                "$ref": "BATDEP2026120300075"
               },
               "tail": {
-                "$ref": "LAB8EXT0000018"
+                "$ref": "BATDEP2026120300023"
               },
               "head": {
-                "$ref": "LAB8EXT0000032"
+                "$ref": "BATDEP2026120300044"
               },
-              "points": "1100:270;1170:190"
+              "points": "300:630;300:775;1090:775;1090:420;1440:420;1440:400"
             },
             {
               "_type": "UMLDependencyView",
-              "_id": "LAB8EXT0000066",
+              "_id": "BATDEP2026120300078",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000065"
+                "$ref": "BATDEP2026120300077"
               },
               "tail": {
-                "$ref": "LAB8EXT0000018"
+                "$ref": "BATDEP2026120300016"
               },
               "head": {
-                "$ref": "LAB8EXT0000039"
+                "$ref": "BATDEP2026120300051"
               },
-              "points": "1100:325;1170:415"
+              "points": "1020:340;1080:340;1080:735;1450:735;1450:705"
             },
             {
               "_type": "UMLDependencyView",
-              "_id": "LAB8EXT0000068",
+              "_id": "BATDEP2026120300080",
               "_parent": {
                 "$ref": "LAB8EXT0000002"
               },
               "model": {
-                "$ref": "LAB8EXT0000067"
+                "$ref": "BATDEP2026120300079"
               },
               "tail": {
-                "$ref": "LAB8EXT0000018"
+                "$ref": "BATDEP2026120300058"
               },
               "head": {
-                "$ref": "LAB8EXT0000046"
+                "$ref": "BATDEP2026120300009"
               },
-              "points": "1080:370;1170:645"
-            },
-            {
-              "_type": "UMLDependencyView",
-              "_id": "LAB8EXT0000070",
-              "_parent": {
-                "$ref": "LAB8EXT0000002"
-              },
-              "model": {
-                "$ref": "LAB8EXT0000069"
-              },
-              "tail": {
-                "$ref": "LAB8EXT0000018"
-              },
-              "head": {
-                "$ref": "LAB8EXT0000025"
-              },
-              "points": "875:370;875:580"
-            },
-            {
-              "_type": "UMLDependencyView",
-              "_id": "LAB8EXT0000072",
-              "_parent": {
-                "$ref": "LAB8EXT0000002"
-              },
-              "model": {
-                "$ref": "LAB8EXT0000071"
-              },
-              "tail": {
-                "$ref": "LAB8EXT0000011"
-              },
-              "head": {
-                "$ref": "LAB8EXT0000053"
-              },
-              "points": "250:460;250:770"
+              "points": "250:940;250:890;15:890;15:280;65:280"
             }
           ]
-        },
-        {
-          "_type": "UMLNode",
-          "_id": "LAB8EXT0000003",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "Браузер React / PWA"
-        },
-        {
-          "_type": "UMLNode",
-          "_id": "LAB8EXT0000010",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "Tauri + CLIP Web Worker"
-        },
-        {
-          "_type": "UMLNode",
-          "_id": "LAB8EXT0000017",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "NestJS API :53000"
-        },
-        {
-          "_type": "UMLNode",
-          "_id": "LAB8EXT0000024",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "Python asyncio :53002"
-        },
-        {
-          "_type": "UMLNode",
-          "_id": "LAB8EXT0000031",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "PostgreSQL 16 :55432"
-        },
-        {
-          "_type": "UMLNode",
-          "_id": "LAB8EXT0000038",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "Redis 7 :56379"
-        },
-        {
-          "_type": "UMLNode",
-          "_id": "LAB8EXT0000045",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "MinIO :59000"
-        },
-        {
-          "_type": "UMLNode",
-          "_id": "LAB8EXT0000052",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "Hugging Face модели CLIP"
-        },
-        {
-          "_type": "UMLDependency",
-          "_id": "LAB8EXT0000059",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "HTTP /api; proxy",
-          "source": {
-            "$ref": "LAB8EXT0000003"
-          },
-          "target": {
-            "$ref": "LAB8EXT0000017"
-          }
-        },
-        {
-          "_type": "UMLDependency",
-          "_id": "LAB8EXT0000061",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "HTTP LAN IPv4",
-          "source": {
-            "$ref": "LAB8EXT0000010"
-          },
-          "target": {
-            "$ref": "LAB8EXT0000017"
-          }
-        },
-        {
-          "_type": "UMLDependency",
-          "_id": "LAB8EXT0000063",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "SQL",
-          "source": {
-            "$ref": "LAB8EXT0000017"
-          },
-          "target": {
-            "$ref": "LAB8EXT0000031"
-          }
-        },
-        {
-          "_type": "UMLDependency",
-          "_id": "LAB8EXT0000065",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "сессии / лента",
-          "source": {
-            "$ref": "LAB8EXT0000017"
-          },
-          "target": {
-            "$ref": "LAB8EXT0000038"
-          }
-        },
-        {
-          "_type": "UMLDependency",
-          "_id": "LAB8EXT0000067",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "S3",
-          "source": {
-            "$ref": "LAB8EXT0000017"
-          },
-          "target": {
-            "$ref": "LAB8EXT0000045"
-          }
-        },
-        {
-          "_type": "UMLDependency",
-          "_id": "LAB8EXT0000069",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "POST task; PUT callback",
-          "source": {
-            "$ref": "LAB8EXT0000017"
-          },
-          "target": {
-            "$ref": "LAB8EXT0000024"
-          }
-        },
-        {
-          "_type": "UMLDependency",
-          "_id": "LAB8EXT0000071",
-          "_parent": {
-            "$ref": "LAB8EXT0000001"
-          },
-          "name": "HTTPS веса модели",
-          "source": {
-            "$ref": "LAB8EXT0000010"
-          },
-          "target": {
-            "$ref": "LAB8EXT0000052"
-          }
         },
         {
           "_type": "UMLUseCaseDiagram",
@@ -13099,6 +13159,160 @@
           },
           "target": {
             "$ref": "LAB8EXT0000110"
+          }
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "BATDEP2026120300001",
+          "_parent": {
+            "$ref": "LAB8EXT0000001"
+          },
+          "name": "Устройство 1 — Windows 10/11",
+          "ownedElements": [
+            {
+              "_type": "UMLComponent",
+              "_id": "BATDEP2026120300008",
+              "_parent": {
+                "$ref": "BATDEP2026120300001"
+              },
+              "name": "Vite HTTPS reverse proxy"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "BATDEP2026120300015",
+              "_parent": {
+                "$ref": "BATDEP2026120300001"
+              },
+              "name": "Node.js / NestJS API"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "BATDEP2026120300022",
+              "_parent": {
+                "$ref": "BATDEP2026120300001"
+              },
+              "name": "Tauri / WebView2 / CLIP"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "BATDEP2026120300029",
+              "_parent": {
+                "$ref": "BATDEP2026120300001"
+              },
+              "name": "Python asyncio"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "BATDEP2026120300036",
+          "_parent": {
+            "$ref": "LAB8EXT0000001"
+          },
+          "name": "Linux VM — WSL2 / Docker",
+          "ownedElements": [
+            {
+              "_type": "UMLComponent",
+              "_id": "BATDEP2026120300043",
+              "_parent": {
+                "$ref": "BATDEP2026120300036"
+              },
+              "name": "TCP-прокси проверки Tauri"
+            },
+            {
+              "_type": "UMLComponent",
+              "_id": "BATDEP2026120300050",
+              "_parent": {
+                "$ref": "BATDEP2026120300036"
+              },
+              "name": "Контейнеры хранения"
+            }
+          ]
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "BATDEP2026120300057",
+          "_parent": {
+            "$ref": "LAB8EXT0000001"
+          },
+          "name": "Устройство 2 — мобильный клиент"
+        },
+        {
+          "_type": "UMLNode",
+          "_id": "BATDEP2026120300064",
+          "_parent": {
+            "$ref": "LAB8EXT0000001"
+          },
+          "name": "Внешние HTTPS-сервисы"
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "BATDEP2026120300071",
+          "_parent": {
+            "$ref": "LAB8EXT0000001"
+          },
+          "name": "HTTP /api",
+          "source": {
+            "$ref": "BATDEP2026120300008"
+          },
+          "target": {
+            "$ref": "BATDEP2026120300015"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "BATDEP2026120300073",
+          "_parent": {
+            "$ref": "LAB8EXT0000001"
+          },
+          "name": "POST task / PUT callback",
+          "source": {
+            "$ref": "BATDEP2026120300015"
+          },
+          "target": {
+            "$ref": "BATDEP2026120300029"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "BATDEP2026120300075",
+          "_parent": {
+            "$ref": "LAB8EXT0000001"
+          },
+          "name": "HTTP TCP 5400",
+          "source": {
+            "$ref": "BATDEP2026120300022"
+          },
+          "target": {
+            "$ref": "BATDEP2026120300043"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "BATDEP2026120300077",
+          "_parent": {
+            "$ref": "LAB8EXT0000001"
+          },
+          "name": "SQL / Redis / S3",
+          "source": {
+            "$ref": "BATDEP2026120300015"
+          },
+          "target": {
+            "$ref": "BATDEP2026120300050"
+          }
+        },
+        {
+          "_type": "UMLDependency",
+          "_id": "BATDEP2026120300079",
+          "_parent": {
+            "$ref": "LAB8EXT0000001"
+          },
+          "name": "HTTPS TCP 5401",
+          "source": {
+            "$ref": "BATDEP2026120300057"
+          },
+          "target": {
+            "$ref": "BATDEP2026120300008"
           }
         }
       ]

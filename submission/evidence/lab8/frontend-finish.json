@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-03T10:38:14.858Z",
+  "tls": "TLSv1.3",
+  "certificateVerifiedAgainstLocalCert": true,
+  "httpsCatalog": true,
+  "minioProxy": true,
+  "guestSource": "mock",
+  "filtered": true,
+  "readOnly": true,
+  "userFailed": true,
+  "feedFallback": true,
+  "visibleGuestWarning": true
+}

@@ -1,5 +1,5 @@
 require('dotenv').config();const fs=require('fs'),assert=require('assert/strict');const {Client}=require('pg');const {createClient}=require('redis');
-const BASE=process.env.BATTERY_TYPE_VERIFY_URL||'http://127.0.0.1:53000/api';let cookie='';const results=[];
+const BASE=process.env.BATTERY_TYPE_VERIFY_URL||'http://127.0.0.1:5400/api';let cookie='';const results=[];
 async function request(path,options={},status=200){const r=await fetch(BASE+path,{...options,headers:{'Content-Type':'application/json',Cookie:cookie,...options.headers}});if(r.headers.get('set-cookie'))cookie=r.headers.get('set-cookie').split(';')[0];assert.equal(r.status,status,await r.clone().text());return status===204?null:r.json();}
 (async()=>{
  const first=await request('/battery_type?limit=24&page=1&minCapacityMah=5500');assert.equal(first.items.length,24);assert(first.total>100);assert(first.items.every(i=>i.capacityMah>=5500));

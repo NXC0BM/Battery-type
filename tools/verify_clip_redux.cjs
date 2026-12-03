@@ -1,7 +1,7 @@
 const {chromium}=require('C:/Users/MAT/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const fs=require('fs'), assert=require('assert/strict');
 (async()=>{
- const browser=await chromium.launchPersistentContext('C:/Web/Battery-type/submission/qa/clip-browser-profile',{executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,viewport:{width:1280,height:1000}});
+ const browser=await chromium.launchPersistentContext('C:/Web/Battery-type/submission/qa/clip-browser-profile',{executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,ignoreHTTPSErrors:true,viewport:{width:1280,height:1000}});
  try {
  const page=await browser.newPage(), errors=[], forbidden=[];
  await page.setViewportSize({width:1280,height:1000});
@@ -21,7 +21,7 @@ const fs=require('fs'), assert=require('assert/strict');
   };
  });
  page.on('console',m=>{if(m.type()==='error')console.log('browser:',m.text().slice(0,200));});
- await page.goto('http://127.0.0.1:53001/#/battery_type');
+ await page.goto('https://localhost:5401/#/battery_type');
  await page.getByText(/Страница 1 из/).waitFor();
  async function search(){
   await page.waitForFunction(()=>!document.querySelector('input[aria-label="Изображение аккумулятора"]')?.disabled);

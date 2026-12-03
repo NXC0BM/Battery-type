@@ -48,23 +48,24 @@ for lecture in Path('C:/Web/course-reference/lectures').glob('*.pdf'):
 result={'date':'2026-12-03','teacherRepository':'https://github.com/iu5git/Web','teacherCommit':source_commit,
  'lectureFiles':len(lectures),'lecturePages':sum(l['pages'] for l in lectures),
  'document':{'pages':pages,'figures':8,'tables':9,'firstPageNumberHidden':True,'sources':14,'appendices':2,'tasks':13,'conclusionResults':13,'sectionWordCounts':words,'citationFirstMentionOrder':order,'introductionHasCitations':False,'bytes':(root/'РПЗ_ЛР8_готово.docx').stat().st_size},
- 'fixed':['Redis guest batch now prepared on initial catalogue load and tested on port5400','All 60 translated article terms included in the subject section','Technical abstract with actual counts','No references in introduction','13 identical tasks in introduction and TZ, 13 corresponding results','Native and asynchronous services in goal','References numbered by first use','Subject section exceeds 500 words','HTTP methods and user roles named for each TZ window','Per-field battery_type storage estimate'],
- 'network':json.loads((root/'evidence/lab8/network-audit.json').read_text(encoding='utf-8')),'feedBootstrap':json.loads((root/'evidence/lab8/feed-bootstrap.json').read_text(encoding='utf-8-sig')),
+ 'fixed':['Technical abstract and matching task lists','60 translated article terms','References in first-use order','Per-field storage estimate','Automatic read-only guest fallback','HTTPS reverse proxy and separate MinIO route','Reconstructed LR6 and LR7 branches','Dynamic native API address; ports 5400/5401/5402','Actual packaged WebView TCP source ports verified'],
+ 'frontend':json.loads((root/'evidence/lab8/frontend-finish.json').read_text(encoding='utf-8')),
+ 'stages':json.loads((root/'evidence/lab8/stage-branches.json').read_text(encoding='utf-8')),
+ 'nativeNetwork':json.loads((root/'evidence/lab8/native-live-network.json').read_text(encoding='utf-8-sig')),
  'notComplete':[
-  {'item':'Automatic guest mock fallback on API failure','source':'README LR6','evidence':'batteryApi.ts only switches via VITE_BATTERY_TYPE_MOCK; API failures propagate'},
-  {'item':'Second reverse proxy route for MinIO','source':'README LR6','evidence':'vite.config.ts proxies /api only'},
-  {'item':'Local HTTPS reverse proxy','source':'Lecture_PWA.pdf p.3 / README LR7','evidence':'No server.https or certificate setup in frontend configuration'},
-  {'item':'Virtual LAN and native client source-port proof','source':'Lecture_PWA.pdf p.16 / README Tauri','evidence':'No ZeroTier service found; deployment must show physical devices; PCAP is a Docker relay, not native source port. Windows currently reserves TCP 52990-53089, including configured 53000/53001; regression test used port5400.'},
-  {'item':'Separate LR6 and LR7 branches','source':'README general requirements','evidence':'Frontend has lab5/lab8 and extra branches; no separate LR6/LR7 snapshots verified'}],
- 'notRechecked':['Current document in TestVKR (no-screen instruction; title warning allowed by Lecture_AI p.2)','Phone HTTPS/PWA session','Current compiled exe UI; shared CLIP source was tested 2026-11-25'],
- 'scopeNote':'Lecture/homework activity and state diagrams are explanatory examples; current LR6-8 require use cases, deployment, ER, one class diagram and two sequences for the async extra. No extra moderator/QR/media/WebLLM tasks were assigned to this user.'}
+  {'item':'ZeroTier virtual LAN','evidence':'Client installation and network ID/owner authorization still required'},
+  {'item':'Phone HTTPS/PWA session','evidence':'Desktop browser viewport and TLS tests passed; physical phone not tested'}],
+ 'manual':{'testvkr':'User screenshot of Desktop RPZ showed only the permitted title warning. Subsequent regenerated document requires a new manual check; title preserved.', 'nativeUi':'Current packaged executable exercised invisibly; screenshots of visible native UI are historical.'},
+ 'scopeNote':'LR6/7 branches are reconstructed stage snapshots, not claimed historical commits. Native packets were captured on VM eth0 and matched to packaged WebView ports; physical Ethernet and ZeroTier are not claimed verified.'}
 (root/'evidence/lab8/lecture-audit.json').write_text(json.dumps(result,ensure_ascii=False,indent=2),encoding='utf-8')
-lines=['Сверка с лекциями преподавателя — 03.12.2026',f'Источник: iu5git/Web, коммит {source_commit}',f'Проверено {len(lectures)} PDF лекций ({result["lecturePages"]} страниц).',
- f'РПЗ: {pages} с., 8 рисунков, 9 содержательных таблиц, 14 источников, 2 приложения.',
- 'Исправлено: технический реферат; отсутствие ссылок во введении; 13 совпадающих задач и результатов; цель с Tauri и asyncio; порядок ссылок; объём предметной области; методы и роли в ТЗ; побайтовый расчёт.',
- 'Название работы на титуле сохранено; номер первой страницы скрыт. Лекция 14, слайд 2 разрешает оставить замечание к титулу.',
- '', 'Не считать выполненным или полностью подтверждённым:']
-for i,item in enumerate(result['notComplete'],1):lines.append(f'{i}. '+{'Automatic guest mock fallback on API failure':'Автоматический гостевой mock при недоступном API — есть только ручной режим переменной окружения.','Second reverse proxy route for MinIO':'Отдельный маршрут reverse proxy для MinIO — сейчас настроен только /api.','Local HTTPS reverse proxy':'Локальный HTTPS-прокси для ЛР7 — в текущем Vite не настроен.','Virtual LAN and native client source-port proof':'Виртуальная LAN (ZeroTier), схема развёртывания трёх физических устройств с IP и захват исходящего порта Tauri не подтверждены: имеющийся PCAP относится только к Docker-прокси → API.','Separate LR6 and LR7 branches':'Отдельные снимки-ветки ЛР6 и ЛР7: не обнаружены. Финальная ЛР8 не доказывает историю этапов.'}[item['item']])
-lines+=['','Без экрана не перепроверены: текущий DOCX в TestVKR, телефон через HTTPS/PWA, окно новой exe-сборки.', 'Прогоны Postman и CLIP от 25.11 остаются историческими доказательствами, а не новым запуском 03.12.', 'Дополнительно исправлено создание гостевой ленты при первом GET каталога: проверены 100 уникальных id и сохранение курсора.','Текущая Windows резервирует TCP 52990–53089, включая штатные порты 53000 и 53001. API-тест выполнен на временном порту 5400. Постоянные адреса в коде и настройки Windows не менялись.','Файл evidence/lab8/lecture-audit.json содержит машинную сверку и источники требований.']
+lines=['Сверка с лекциями преподавателя — 03.12.2026',f'Источник: iu5git/Web, коммит {source_commit}',f'Проверено {len(lectures)} PDF лекций ({result["lecturePages"]} страниц).',f'РПЗ: {pages} с., 8 рисунков, 9 содержательных таблиц, 14 источников, 2 приложения.',
+ 'Исправлено: структура РПЗ, 13 совпадающих задач и результатов, 60 терминов, ссылки, расчёт хранения; гостевой fallback, HTTPS, прокси MinIO, снимки веток ЛР6 и ЛР7, адреса и порты.',
+ 'ЛР6/7 восстановлены как снимки этапов, а не представлены историей прежней разработки.',
+ 'Собранный Tauri: порты WebView2 64150 и 64161 → сервер 5400 подтверждены Windows. Linux AF_PACKET записал 204 пакета; 86 совпадают с этими соединениями, 40 содержат данные. Захват выполнен на eth0 виртуальной машины; физический Ethernet не проверялся.',
+ 'TestVKR: пользователь проверил предыдущий итоговый файл, осталось только допустимое замечание к названию. После нового формирования РПЗ нужна повторная ручная проверка.',
+ 'Осталось: ZeroTier (установка, Network ID, авторизация); проверка HTTPS/PWA на физическом телефоне.',
+ 'Окно новой exe-сборки не открывалось; старые снимки подписаны как исторические.',
+ 'Название работы сохранено. Лекция 14, слайд 2 допускает замечание к титулу.']
 (root/'Сверка_с_лекциями.txt').write_text('\n'.join(lines)+'\n',encoding='utf-8')
-print(f'PASS: document structure, references, word counts and 13 matching tasks; {pages} pages. Five implementation/delivery gaps recorded explicitly.')
+assert result['nativeNetwork']['PacketCaptureVerified'] and result['nativeNetwork']['MatchedNativePackets']>0
+print(f'PASS: document structure, native capture and current evidence; {pages} pages. Two network/device checks remain explicit.')

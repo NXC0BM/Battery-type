@@ -5,7 +5,7 @@
   "lectureFiles": 15,
   "lecturePages": 303,
   "document": {
-    "pages": 34,
+    "pages": 35,
     "figures": 8,
     "tables": 9,
     "firstPageNumberHidden": true,
@@ -17,7 +17,7 @@
       "РЕФЕРАТ": 243,
       "ВВЕДЕНИЕ": 300,
       "1 ПРЕДМЕТНАЯ ОБЛАСТЬ": 560,
-      "2 АРХИТЕКТУРА": 435,
+      "2 АРХИТЕКТУРА": 499,
       "3 АЛГОРИТМЫ": 931,
       "4 ОПИСАНИЕ ИНТЕРФЕЙСА": 412,
       "ЗАКЛЮЧЕНИЕ": 163,
@@ -42,80 +42,102 @@
       14
     ],
     "introductionHasCitations": false,
-    "bytes": 619301
+    "bytes": 692645
   },
   "fixed": [
-    "Redis guest batch now prepared on initial catalogue load and tested on port5400",
-    "All 60 translated article terms included in the subject section",
-    "Technical abstract with actual counts",
-    "No references in introduction",
-    "13 identical tasks in introduction and TZ, 13 corresponding results",
-    "Native and asynchronous services in goal",
-    "References numbered by first use",
-    "Subject section exceeds 500 words",
-    "HTTP methods and user roles named for each TZ window",
-    "Per-field battery_type storage estimate"
+    "Technical abstract and matching task lists",
+    "60 translated article terms",
+    "References in first-use order",
+    "Per-field storage estimate",
+    "Automatic read-only guest fallback",
+    "HTTPS reverse proxy and separate MinIO route",
+    "Reconstructed LR6 and LR7 branches",
+    "Dynamic native API address; ports 5400/5401/5402",
+    "Actual packaged WebView TCP source ports verified"
   ],
-  "network": {
-    "date": "2026-12-03",
-    "compiledNativeAddress": "192.168.1.128",
-    "addressPresentOnHost": true,
-    "source": "Read-only Get-NetIPAddress -AddressFamily IPv4",
-    "virtualLanAndPhoneNotVerified": true,
-    "defaultPortsReservedOnHost": {
-      "api": 53000,
-      "frontend": 53001,
-      "excludedTcpRange": "52990-53089"
-    },
-    "testApiPort": 5400,
-    "portSettingsChanged": false
+  "frontend": {
+    "date": "2026-12-03T10:38:14.858Z",
+    "tls": "TLSv1.3",
+    "certificateVerifiedAgainstLocalCert": true,
+    "httpsCatalog": true,
+    "minioProxy": true,
+    "guestSource": "mock",
+    "filtered": true,
+    "readOnly": true,
+    "userFailed": true,
+    "feedFallback": true,
+    "visibleGuestWarning": true
   },
-  "feedBootstrap": {
-    "date": "2026-12-03T10:16:07.910Z",
-    "api": "http://127.0.0.1:5400/api",
-    "checks": [
-      "Initial catalogue GET creates guest cookie and Redis batch",
-      "100 unique ids before opening feed",
-      "Two guests have distinct sessions",
-      "Page change preserves existing batch and cursor",
-      "First feed read returns the preserved position"
+  "stages": {
+    "date": "2026-12-03T10:52:44.300Z",
+    "reconstructedSnapshots": true,
+    "backendAsyncDisabled": true,
+    "stages": [
+      {
+        "stage": 6,
+        "video": true,
+        "clip": false,
+        "model3d": false,
+        "desktopWidth": 420,
+        "mobileWidth": 420,
+        "pwa": false,
+        "errors": []
+      },
+      {
+        "stage": 7,
+        "video": true,
+        "clip": false,
+        "model3d": false,
+        "desktopWidth": 1100,
+        "mobileWidth": 390,
+        "pwa": true,
+        "errors": []
+      }
+    ]
+  },
+  "nativeNetwork": {
+    "Date": "2026-12-03T11:41:04.3566915Z",
+    "PackagedExe": true,
+    "WindowShown": false,
+    "NativePid": 21836,
+    "ServerPort": 5400,
+    "ClientPorts": [
+      64150,
+      64161
     ],
-    "batchSize": 100,
-    "cursorBeforeRefresh": 5,
-    "cursorAfterRefresh": 5,
-    "firstFeedPosition": 6
+    "SocketObservations": 43,
+    "WindowsSocketsVerified": true,
+    "CaptureRequested": true,
+    "ViaVm": true,
+    "PcapPresent": true,
+    "PcapBytes": 20690,
+    "PacketCaptureVerified": true,
+    "ExeSha256": "89136247DB903B9A3806DA1D509D04D0E85C43A619A4F2680F9FCB5499499093",
+    "CaptureMethod": "Linux AF_PACKET on WSL eth0; real packaged WebView traffic to VM proxy, not physical Ethernet",
+    "CapturePackets": 204,
+    "MatchedNativePackets": 86,
+    "MatchedPayloadPackets": 40,
+    "CapturedClientPorts": [
+      64150,
+      64161
+    ],
+    "PcapSha256": "3372d32401a07b06436e4307f4cc42020e80a6dcd8215a8a358fafb5ae351b98",
+    "PcapFile": "native-trace-private/native-vm.pcap",
+    "PktMonCaptureVerified": false
   },
   "notComplete": [
     {
-      "item": "Automatic guest mock fallback on API failure",
-      "source": "README LR6",
-      "evidence": "batteryApi.ts only switches via VITE_BATTERY_TYPE_MOCK; API failures propagate"
+      "item": "ZeroTier virtual LAN",
+      "evidence": "Client installation and network ID/owner authorization still required"
     },
     {
-      "item": "Second reverse proxy route for MinIO",
-      "source": "README LR6",
-      "evidence": "vite.config.ts proxies /api only"
-    },
-    {
-      "item": "Local HTTPS reverse proxy",
-      "source": "Lecture_PWA.pdf p.3 / README LR7",
-      "evidence": "No server.https or certificate setup in frontend configuration"
-    },
-    {
-      "item": "Virtual LAN and native client source-port proof",
-      "source": "Lecture_PWA.pdf p.16 / README Tauri",
-      "evidence": "No ZeroTier service found; deployment must show physical devices; PCAP is a Docker relay, not native source port. Windows currently reserves TCP 52990-53089, including configured 53000/53001; regression test used port5400."
-    },
-    {
-      "item": "Separate LR6 and LR7 branches",
-      "source": "README general requirements",
-      "evidence": "Frontend has lab5/lab8 and extra branches; no separate LR6/LR7 snapshots verified"
+      "item": "Phone HTTPS/PWA session",
+      "evidence": "Desktop browser viewport and TLS tests passed; physical phone not tested"
     }
   ],
-  "notRechecked": [
-    "Current document in TestVKR (no-screen instruction; title warning allowed by Lecture_AI p.2)",
-    "Phone HTTPS/PWA session",
-    "Current compiled exe UI; shared CLIP source was tested 2026-11-25"
-  ],
-  "scopeNote": "Lecture/homework activity and state diagrams are explanatory examples; current LR6-8 require use cases, deployment, ER, one class diagram and two sequences for the async extra. No extra moderator/QR/media/WebLLM tasks were assigned to this user."
+  "manual": {
+    "testvkr": "User screenshot of Desktop RPZ showed only the permitted title warning. Subsequent regenerated document requires a new manual check; title preserved.",
+    "nativeUi": "Current packaged executable exercised invisibly; screenshots of visible native UI are historical."
+  },
+  "scopeNote": "LR6/7 branches are reconstructed stage snapshots, not claimed historical commits. Native packets were captured on VM eth0 and matched to packaged WebView ports; physical Ethernet and ZeroTier are not claimed verified."
 }

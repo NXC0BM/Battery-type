@@ -17,7 +17,7 @@ for path in paths:
     p=root/path
     assert p.is_file(),path
     assert 'qa' not in p.relative_to(root).parts,path
-    assert p.suffix.lower() in {'.py','.cjs','.ts','.sql','.md','.mdj','.json','.docx','.pdf','.png','.txt'} or path=='.gitignore',path
+    assert p.suffix.lower() in {'.py','.cjs','.ts','.sql','.md','.mdj','.json','.docx','.pdf','.png','.txt','.ps1'} or path=='.gitignore',path
     assert not any(x in path.lower() for x in ['.env','credential','secret','pcap']),path
     data=p.read_bytes()
     if p.suffix=='.docx':
@@ -26,7 +26,7 @@ for path in paths:
         with pdfplumber.open(p) as pdf:text='\n'.join(page.extract_text() or '' for page in pdf.pages)
     elif p.suffix=='.png':
         assert data.startswith((b'\x89PNG\r\n\x1a\n',b'\xff\xd8'));text=''
-    else:text=data.decode('utf-8')
+    else:text=data.decode('utf-8-sig')
     assert not any(re.search(pattern,text) for pattern in patterns),f'Secret-like value requires review: {path}'
     manifest.append({'path':path,'bytes':len(data),'sha256':hashlib.sha256(data).hexdigest()})
 result={'files':manifest,'review':'Text, DOCX XML and PDF text scanned for session tokens, GitHub tokens, JWTs and private keys. Native window screenshots visually reviewed. New captures and exe are ignored; reviewed metadata contains only Host/User-Agent and no Cookie values.',

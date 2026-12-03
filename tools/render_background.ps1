@@ -1,4 +1,4 @@
-$ErrorActionPreference='Stop'
+﻿$ErrorActionPreference='Stop'
 Set-Location -LiteralPath (Split-Path -Parent $PSScriptRoot)
 $renderRoot=Join-Path (Get-Location) 'submission\qa\background-final'
 Copy-Item -LiteralPath 'submission\РПЗ_ЛР8_готово.docx' -Destination (Join-Path $renderRoot 'report.docx') -Force

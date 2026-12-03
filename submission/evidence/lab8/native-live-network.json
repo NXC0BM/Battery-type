@@ -1,0 +1,30 @@
+{
+  "Date": "2026-12-03T11:41:04.3566915Z",
+  "PackagedExe": true,
+  "WindowShown": false,
+  "NativePid": 21836,
+  "ServerPort": 5400,
+  "ClientPorts": [
+    64150,
+    64161
+  ],
+  "SocketObservations": 43,
+  "WindowsSocketsVerified": true,
+  "CaptureRequested": true,
+  "ViaVm": true,
+  "PcapPresent": true,
+  "PcapBytes": 20690,
+  "PacketCaptureVerified": true,
+  "ExeSha256": "89136247DB903B9A3806DA1D509D04D0E85C43A619A4F2680F9FCB5499499093",
+  "CaptureMethod": "Linux AF_PACKET on WSL eth0; real packaged WebView traffic to VM proxy, not physical Ethernet",
+  "CapturePackets": 204,
+  "MatchedNativePackets": 86,
+  "MatchedPayloadPackets": 40,
+  "CapturedClientPorts": [
+    64150,
+    64161
+  ],
+  "PcapSha256": "3372d32401a07b06436e4307f4cc42020e80a6dcd8215a8a358fafb5ae351b98",
+  "PcapFile": "native-trace-private/native-vm.pcap",
+  "PktMonCaptureVerified": false
+}

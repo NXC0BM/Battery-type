@@ -13,3 +13,8 @@ submission/native/*.exe
 
 # Original article is delivered locally for printing, like literature PDFs.
 submission/Для_печати/Статья_2026_для_печати_6_страниц.pdf
+
+submission/evidence/lab8/native-trace-private/
+
+submission/native/battery_type-api.txt
+submission/evidence/lab8/zerotier-private/

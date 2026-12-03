@@ -9,7 +9,6 @@ report-size — браузерная сводка фактического ра�
 index-measurements и redis-feed — визуализации фактических сохранённых данных,
 не снимки pgAdmin или терминала. Исходные JSON находятся в evidence/lab8.
 sequence-async — иллюстрация диаграммы из модели, не снимок окна StarUML.
-native-lan-api.pcap — настоящий tcpdump с пакетом назначения
-192.168.1.128:53000 на участке временный Docker-прокси → API.
-Захват физического Ethernet-интерфейса не выполнялся.
+native-live-network.json — проверка текущего exe в скрытом режиме: порты WebView2 64150 и 64161 → API 5400.
+Linux AF_PACKET: 204 пакета, 86 совпадают с соединениями текущего WebView2; 40 содержат данные. Настоящий PCAP находится в evidence/lab8/native-trace-private/native-vm.pcap локального ZIP; в Git не публикуется. Интерфейс захвата — eth0 VM, а не физический Ethernet. Старый native-lan-api.pcap относится к прежнему Docker-прокси.
 TestVKR итогового DOCX: в режиме КуР остаётся одно замечание к названию работы.

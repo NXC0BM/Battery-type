@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-03T10:52:44.300Z",
+  "reconstructedSnapshots": true,
+  "backendAsyncDisabled": true,
+  "stages": [
+    {
+      "stage": 6,
+      "video": true,
+      "clip": false,
+      "model3d": false,
+      "desktopWidth": 420,
+      "mobileWidth": 420,
+      "pwa": false,
+      "errors": []
+    },
+    {
+      "stage": 7,
+      "video": true,
+      "clip": false,
+      "model3d": false,
+      "desktopWidth": 1100,
+      "mobileWidth": 390,
+      "pwa": true,
+      "errors": []
+    }
+  ]
+}

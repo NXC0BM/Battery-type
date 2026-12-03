@@ -1,6 +1,6 @@
 const fs=require('fs'),assert=require('assert/strict');
 process.chdir(require('path').resolve(__dirname,'..'));
-const base='http://127.0.0.1:53000/api';let cookie='';const checks=[];
+const base='http://127.0.0.1:5400/api';let cookie='';const checks=[];
 async function call(path,method='GET',body,status=200){const form=body instanceof FormData;const r=await fetch(base+path,{method,headers:{Cookie:cookie,...(!form&&body?{'Content-Type':'application/json'}:{})},body:form?body:body?JSON.stringify(body):undefined});if(r.headers.get('set-cookie'))cookie=r.headers.get('set-cookie').split(';')[0];const raw=await r.text();assert.equal(r.status,status,raw);return !raw?null:JSON.parse(raw);}
 (async()=>{
  const credentials={username:'battery_type_glb_'+Date.now(),password:'BatteryType2026!'};await call('/users/register','POST',credentials,201);await call('/users/login','POST',credentials);

@@ -1,6 +1,6 @@
 require('dotenv').config({quiet:true});
 const {createClient}=require('redis'),assert=require('assert/strict');
-const api=process.env.BATTERY_TYPE_TEST_API_URL||'http://127.0.0.1:53000/api';
+const api=process.env.BATTERY_TYPE_TEST_API_URL||'http://127.0.0.1:5400/api';
 (async()=>{
  const redis=createClient({url:process.env.REDIS_URL});await redis.connect();
  const owned=[];

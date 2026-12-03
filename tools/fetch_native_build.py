@@ -36,6 +36,6 @@ with zipfile.ZipFile(io.BytesIO(request(f"actions/artifacts/{artifact['id']}/zip
     assert binary.startswith(b'MZ')
 for target in ['submission/native/battery_type-native.exe', 'C:/Web/native-build-final/battery_type-native.exe']:
     Path(target).write_bytes(binary)
-metadata = {'date': '2026-11-25', 'workflow': run['html_url'], 'commit': sha, 'sha256': hashlib.sha256(binary).hexdigest(), 'bytes': len(binary), 'uiVerified': False, 'note': 'Windows Actions build. Search checked headlessly in shared React/Worker source; no native window opened per user instruction.'}
+metadata = {'date': '2026-12-03', 'workflow': run['html_url'], 'commit': sha, 'sha256': hashlib.sha256(binary).hexdigest(), 'bytes': len(binary), 'uiVerified': False, 'note': 'Windows Actions build. Search checked headlessly in shared React/Worker source; no native window opened per user instruction.'}
 Path('submission/evidence/lab8/native-build.json').write_text(json.dumps(metadata, indent=2)+'\n', encoding='utf-8')
 print('Downloaded current Windows executable:', metadata['sha256'])

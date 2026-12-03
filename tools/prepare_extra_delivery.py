@@ -3,9 +3,9 @@ import shutil, json
 
 root=Path('submission'); source=root/'evidence/lab8'; target=root/'Скриншоты_ДЗ_и_допов'
 groups={
- '01_ДЗ':['testvkr-final-window.png','report-size.png','staruml-er-window.png','staruml-classes-window.png','staruml-sequence-window.png'],
+ '01_ДЗ':['testvkr-final-window.png','report-size.png','https-catalog.png','guest-fallback.png','lab6-snapshot.png','lab7-snapshot.png','staruml-er-window.png','staruml-classes-window.png','staruml-sequence-window.png'],
  '02_Индексы':['grid-readable.png','pagination-readable.png','index-measurements.png','redis-feed.png'],
- '03_Нативное':['native-window.png','native-detail-window.png','clip-search.png','clip-page2.png','native-lan-api.pcap','native-lan-api.txt'],
+ '03_Нативное':['native-window.png','native-detail-window.png','clip-search.png','clip-page2.png','native-live-network.json'],
  '04_Асинхронность':['rotation-before-readable.png','rotation-after-readable.png','rotation-readable.json'],
 }
 for group,files in groups.items():
@@ -25,9 +25,8 @@ report-size — браузерная сводка фактического ра�
 index-measurements и redis-feed — визуализации фактических сохранённых данных,
 не снимки pgAdmin или терминала. Исходные JSON находятся в evidence/lab8.
 sequence-async — иллюстрация диаграммы из модели, не снимок окна StarUML.
-native-lan-api.pcap — настоящий tcpdump с пакетом назначения
-192.168.1.128:53000 на участке временный Docker-прокси → API.
-Захват физического Ethernet-интерфейса не выполнялся.
+native-live-network.json — проверка текущего exe в скрытом режиме: порты WebView2 64150 и 64161 → API 5400.
+Linux AF_PACKET: 204 пакета, 86 совпадают с соединениями текущего WebView2; 40 содержат данные. Настоящий PCAP находится в evidence/lab8/native-trace-private/native-vm.pcap локального ZIP; в Git не публикуется. Интерфейс захвата — eth0 VM, а не физический Ethernet. Старый native-lan-api.pcap относится к прежнему Docker-прокси.
 TestVKR итогового DOCX: в режиме КуР остаётся одно замечание к названию работы.
 ''',encoding='utf-8')
 branches=[

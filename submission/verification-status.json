@@ -7,7 +7,7 @@
     "lectureFiles": 15,
     "lecturePages": 303,
     "document": {
-      "pages": 34,
+      "pages": 35,
       "figures": 8,
       "tables": 9,
       "firstPageNumberHidden": true,
@@ -19,7 +19,7 @@
         "РЕФЕРАТ": 243,
         "ВВЕДЕНИЕ": 300,
         "1 ПРЕДМЕТНАЯ ОБЛАСТЬ": 560,
-        "2 АРХИТЕКТУРА": 435,
+        "2 АРХИТЕКТУРА": 499,
         "3 АЛГОРИТМЫ": 931,
         "4 ОПИСАНИЕ ИНТЕРФЕЙСА": 412,
         "ЗАКЛЮЧЕНИЕ": 163,
@@ -44,87 +44,108 @@
         14
       ],
       "introductionHasCitations": false,
-      "bytes": 619301
+      "bytes": 692645
     },
     "fixed": [
-      "Redis guest batch now prepared on initial catalogue load and tested on port5400",
-      "All 60 translated article terms included in the subject section",
-      "Technical abstract with actual counts",
-      "No references in introduction",
-      "13 identical tasks in introduction and TZ, 13 corresponding results",
-      "Native and asynchronous services in goal",
-      "References numbered by first use",
-      "Subject section exceeds 500 words",
-      "HTTP methods and user roles named for each TZ window",
-      "Per-field battery_type storage estimate"
+      "Technical abstract and matching task lists",
+      "60 translated article terms",
+      "References in first-use order",
+      "Per-field storage estimate",
+      "Automatic read-only guest fallback",
+      "HTTPS reverse proxy and separate MinIO route",
+      "Reconstructed LR6 and LR7 branches",
+      "Dynamic native API address; ports 5400/5401/5402",
+      "Actual packaged WebView TCP source ports verified"
     ],
-    "network": {
-      "date": "2026-12-03",
-      "compiledNativeAddress": "192.168.1.128",
-      "addressPresentOnHost": true,
-      "source": "Read-only Get-NetIPAddress -AddressFamily IPv4",
-      "virtualLanAndPhoneNotVerified": true,
-      "defaultPortsReservedOnHost": {
-        "api": 53000,
-        "frontend": 53001,
-        "excludedTcpRange": "52990-53089"
-      },
-      "testApiPort": 5400,
-      "portSettingsChanged": false
+    "frontend": {
+      "date": "2026-12-03T10:38:14.858Z",
+      "tls": "TLSv1.3",
+      "certificateVerifiedAgainstLocalCert": true,
+      "httpsCatalog": true,
+      "minioProxy": true,
+      "guestSource": "mock",
+      "filtered": true,
+      "readOnly": true,
+      "userFailed": true,
+      "feedFallback": true,
+      "visibleGuestWarning": true
     },
-    "feedBootstrap": {
-      "date": "2026-12-03T10:16:07.910Z",
-      "api": "http://127.0.0.1:5400/api",
-      "checks": [
-        "Initial catalogue GET creates guest cookie and Redis batch",
-        "100 unique ids before opening feed",
-        "Two guests have distinct sessions",
-        "Page change preserves existing batch and cursor",
-        "First feed read returns the preserved position"
+    "stages": {
+      "date": "2026-12-03T10:52:44.300Z",
+      "reconstructedSnapshots": true,
+      "backendAsyncDisabled": true,
+      "stages": [
+        {
+          "stage": 6,
+          "video": true,
+          "clip": false,
+          "model3d": false,
+          "desktopWidth": 420,
+          "mobileWidth": 420,
+          "pwa": false,
+          "errors": []
+        },
+        {
+          "stage": 7,
+          "video": true,
+          "clip": false,
+          "model3d": false,
+          "desktopWidth": 1100,
+          "mobileWidth": 390,
+          "pwa": true,
+          "errors": []
+        }
+      ]
+    },
+    "nativeNetwork": {
+      "Date": "2026-12-03T11:41:04.3566915Z",
+      "PackagedExe": true,
+      "WindowShown": false,
+      "NativePid": 21836,
+      "ServerPort": 5400,
+      "ClientPorts": [
+        64150,
+        64161
       ],
-      "batchSize": 100,
-      "cursorBeforeRefresh": 5,
-      "cursorAfterRefresh": 5,
-      "firstFeedPosition": 6
+      "SocketObservations": 43,
+      "WindowsSocketsVerified": true,
+      "CaptureRequested": true,
+      "ViaVm": true,
+      "PcapPresent": true,
+      "PcapBytes": 20690,
+      "PacketCaptureVerified": true,
+      "ExeSha256": "89136247DB903B9A3806DA1D509D04D0E85C43A619A4F2680F9FCB5499499093",
+      "CaptureMethod": "Linux AF_PACKET on WSL eth0; real packaged WebView traffic to VM proxy, not physical Ethernet",
+      "CapturePackets": 204,
+      "MatchedNativePackets": 86,
+      "MatchedPayloadPackets": 40,
+      "CapturedClientPorts": [
+        64150,
+        64161
+      ],
+      "PcapSha256": "3372d32401a07b06436e4307f4cc42020e80a6dcd8215a8a358fafb5ae351b98",
+      "PcapFile": "native-trace-private/native-vm.pcap",
+      "PktMonCaptureVerified": false
     },
     "notComplete": [
       {
-        "item": "Automatic guest mock fallback on API failure",
-        "source": "README LR6",
-        "evidence": "batteryApi.ts only switches via VITE_BATTERY_TYPE_MOCK; API failures propagate"
+        "item": "ZeroTier virtual LAN",
+        "evidence": "Client installation and network ID/owner authorization still required"
       },
       {
-        "item": "Second reverse proxy route for MinIO",
-        "source": "README LR6",
-        "evidence": "vite.config.ts proxies /api only"
-      },
-      {
-        "item": "Local HTTPS reverse proxy",
-        "source": "Lecture_PWA.pdf p.3 / README LR7",
-        "evidence": "No server.https or certificate setup in frontend configuration"
-      },
-      {
-        "item": "Virtual LAN and native client source-port proof",
-        "source": "Lecture_PWA.pdf p.16 / README Tauri",
-        "evidence": "No ZeroTier service found; deployment must show physical devices; PCAP is a Docker relay, not native source port. Windows currently reserves TCP 52990-53089, including configured 53000/53001; regression test used port5400."
-      },
-      {
-        "item": "Separate LR6 and LR7 branches",
-        "source": "README general requirements",
-        "evidence": "Frontend has lab5/lab8 and extra branches; no separate LR6/LR7 snapshots verified"
+        "item": "Phone HTTPS/PWA session",
+        "evidence": "Desktop browser viewport and TLS tests passed; physical phone not tested"
       }
     ],
-    "notRechecked": [
-      "Current document in TestVKR (no-screen instruction; title warning allowed by Lecture_AI p.2)",
-      "Phone HTTPS/PWA session",
-      "Current compiled exe UI; shared CLIP source was tested 2026-11-25"
-    ],
-    "scopeNote": "Lecture/homework activity and state diagrams are explanatory examples; current LR6-8 require use cases, deployment, ER, one class diagram and two sequences for the async extra. No extra moderator/QR/media/WebLLM tasks were assigned to this user."
+    "manual": {
+      "testvkr": "User screenshot of Desktop RPZ showed only the permitted title warning. Subsequent regenerated document requires a new manual check; title preserved.",
+      "nativeUi": "Current packaged executable exercised invisibly; screenshots of visible native UI are historical."
+    },
+    "scopeNote": "LR6/7 branches are reconstructed stage snapshots, not claimed historical commits. Native packets were captured on VM eth0 and matched to packaged WebView ports; physical Ethernet and ZeroTier are not claimed verified."
   },
   "api": {
-    "at": "2026-11-23T18:19:04.541Z",
-    "passed": true,
-    "totalRows": 100107,
+    "at": "2026-12-03T10:55:29.747Z",
+    "totalRows": 100113,
     "checks": [
       "Pagination + EAV numeric capacity filter",
       "Pagination validation",
@@ -139,26 +160,18 @@
       "Real EXPLAIN ANALYZE with/without capacity index; index restored by ROLLBACK"
     ]
   },
-  "browser": {
-    "passed": true,
-    "checks": [
-      "catalog loads API",
-      "pagination changes",
-      "session login",
-      "Three.js canvas",
-      "delayed rotation visible",
-      "Redux page retained on return",
-      "390px no horizontal overflow",
-      "logout"
-    ]
+  "postman": {
+    "requests": 27,
+    "assertions": 29,
+    "failed": 0
   },
   "clip": {
-    "at": "2026-11-25T11:13:17.100Z",
-    "passed": true,
+    "date": "2026-12-03T10:40:10.004Z",
+    "image": "DefaultImage.jpg",
     "metric": "(1 + cosine) / 2",
     "threshold": 0.63,
     "topK": 3,
-    "result": "Найдено: 3. Близость (1 + cos) / 2: 0.639, 0.639, 0.639",
+    "status": "Найдено: 3. Близость (1 + cos) / 2: 0.639, 0.639, 0.639",
     "checks": [
       "Actual CLIP image-to-English-text inference",
       "24 current-page candidates, no deduplication of cards",
@@ -167,38 +180,199 @@
       "Second page results only from second page",
       "No descriptions or feed requests"
     ],
-    "textVectorsComputed": 6
+    "textVectorsComputed": 6,
+    "requests": [
+      {
+        "ids": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "cached": 0
+      },
+      {
+        "ids": [
+          1,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21,
+          22,
+          23,
+          24,
+          25,
+          26
+        ],
+        "cached": 6
+      },
+      {
+        "ids": [
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          42,
+          43,
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "cached": 6
+      }
+    ],
+    "resultIds": [
+      [
+        7,
+        11,
+        15
+      ],
+      [
+        7,
+        11,
+        15
+      ],
+      [
+        27,
+        31,
+        35
+      ]
+    ],
+    "errors": []
   },
-  "postman": {
-    "at": "2026-11-25",
-    "requests": 27,
-    "assertions": 29,
-    "failed": 0
+  "frontend": {
+    "date": "2026-12-03T10:38:14.858Z",
+    "tls": "TLSv1.3",
+    "certificateVerifiedAgainstLocalCert": true,
+    "httpsCatalog": true,
+    "minioProxy": true,
+    "guestSource": "mock",
+    "filtered": true,
+    "readOnly": true,
+    "userFailed": true,
+    "feedFallback": true,
+    "visibleGuestWarning": true
   },
-  "pages": {
-    "url": "https://nxc0bm.github.io/Battery-type-frontend/#/battery_type",
-    "passed": true,
-    "apiRequests": 0
+  "stageSnapshots": {
+    "date": "2026-12-03T10:52:44.300Z",
+    "reconstructedSnapshots": true,
+    "backendAsyncDisabled": true,
+    "stages": [
+      {
+        "stage": 6,
+        "video": true,
+        "clip": false,
+        "model3d": false,
+        "desktopWidth": 420,
+        "mobileWidth": 420,
+        "pwa": false,
+        "errors": []
+      },
+      {
+        "stage": 7,
+        "video": true,
+        "clip": false,
+        "model3d": false,
+        "desktopWidth": 1100,
+        "mobileWidth": 390,
+        "pwa": true,
+        "errors": []
+      }
+    ]
   },
-  "native": {
-    "date": "2026-11-25",
-    "workflow": "https://github.com/NXC0BM/Battery-type-native/actions/runs/45600945694",
-    "commit": "178ca37cddaa5d947db97cb8af7f9d5dd6a72bd1",
-    "sha256": "0e417435d2c11c45b9d9d7e6b5bbfda4bd975bee6e9823edca18a26a8f6037c5",
-    "bytes": 14019584,
+  "nativeBuild": {
+    "date": "2026-12-03",
+    "workflow": "https://github.com/NXC0BM/Battery-type-native/actions/runs/47087696882",
+    "commit": "f2fdfca7a07beea9bc032c236adc1494fe3074a5",
+    "sha256": "89136247db903b9a3806da1d509d04d0e85c43a619a4f2680f9fcb5499499093",
+    "bytes": 14341120,
     "uiVerified": false,
-    "note": "Windows Actions build. Search checked headlessly in shared React/Worker source; no native window opened per user instruction.",
-    "built": true,
-    "apiUrl": "http://192.168.1.128:53000/api",
-    "stalePwaCacheMigrated": true
+    "note": "Windows Actions build. Search checked headlessly in shared React/Worker source; no native window opened per user instruction."
+  },
+  "nativeNetwork": {
+    "Date": "2026-12-03T11:41:04.3566915Z",
+    "PackagedExe": true,
+    "WindowShown": false,
+    "NativePid": 21836,
+    "ServerPort": 5400,
+    "ClientPorts": [
+      64150,
+      64161
+    ],
+    "SocketObservations": 43,
+    "WindowsSocketsVerified": true,
+    "CaptureRequested": true,
+    "ViaVm": true,
+    "PcapPresent": true,
+    "PcapBytes": 20690,
+    "PacketCaptureVerified": true,
+    "ExeSha256": "89136247DB903B9A3806DA1D509D04D0E85C43A619A4F2680F9FCB5499499093",
+    "CaptureMethod": "Linux AF_PACKET on WSL eth0; real packaged WebView traffic to VM proxy, not physical Ethernet",
+    "CapturePackets": 204,
+    "MatchedNativePackets": 86,
+    "MatchedPayloadPackets": 40,
+    "CapturedClientPorts": [
+      64150,
+      64161
+    ],
+    "PcapSha256": "3372d32401a07b06436e4307f4cc42020e80a6dcd8215a8a358fafb5ae351b98",
+    "PcapFile": "native-trace-private/native-vm.pcap",
+    "PktMonCaptureVerified": false
   },
   "manual": {
-    "testvkr": "Last GUI check on 2026-11-24 before article-source update showed only a title warning. User explicitly accepts the title and asked not to change it. No GUI rerun after article update per user no-screen instruction. See evidence/lab8/testvkr-final-window.png",
-    "wordPdf": "Background PDF layout reviewed on 2026-12-03: report 34 pages, corrections 18 pages, calculation 1 page. Exported on copies with headless LibreOffice; Word-specific pagination is not confirmed; last GUI TestVKR check predates article update; title warning accepted by user.",
-    "starumlScreenshots": "Three genuine StarUML window screenshots captured for core ER, classes and sequence; final extra async diagram is generated from native model",
-    "postmanHeadersScreenshot": "Genuine Headers screenshot of GET capacity filter with HTTP 200 captured",
-    "nativeNetworkCapture": "Real tcpdump PCAP captured through temporary Docker relay; upstream packets target 192.168.1.128:53000; not physical Ethernet",
-    "classInterfaces": "Applied accepted Chekhovich RPZ reference: four layers, two icon API interfaces, sequence frontend/users/battery_type",
-    "printedPaper": "Print all six pages of 2606.12664v1, highlight ten terms on each page, write sixty translations separately by hand"
+    "testvkr": "User screenshot showed only permitted title warning before latest regeneration. Title unchanged; regenerated file needs manual rerun.",
+    "phone": "Not tested on physical phone",
+    "zeroTier": "Pending network ID and installation/authorization",
+    "packetCapture": "Verified on VM eth0 using AF_PACKET and actual packaged WebView socket ports. Physical Ethernet not checked.",
+    "nativeUi": "Current exe exercised invisibly. Visible UI screenshots are historical."
   }
 }
