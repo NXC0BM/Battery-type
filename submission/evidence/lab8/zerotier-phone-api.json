@@ -1,0 +1,13 @@
+{
+  "date": "2026-12-09 00:05:46 +03:00",
+  "result": "Phone reached API over ZeroTier",
+  "phoneReport": "JSON response equivalent to prior Wi-Fi screenshot",
+  "windowsSocketObservation": "TCP    10.20.28.98:5400       10.20.28.157:50130     TIME_WAIT       0",
+  "windowsApiHttpStatus": 200,
+  "windowsApiResponseBytes": 1170,
+  "happVpnEnabled": true,
+  "screenshotsLocal": [
+    "central-two-authorized.png",
+    "android-zerotier-ok.png"
+  ]
+}
