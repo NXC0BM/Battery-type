@@ -9,3 +9,5 @@
 Результат сборки: https://github.com/NXC0BM/Battery-type-native/actions . Бинарный файл не добавляется в Git; он включён в локальный ZIP.
 
 Проверка 03.12.2026: настоящий exe запущен с `--network-check` без окна. Windows и PCAP на eth0 VM подтвердили соединения WebView2; сводка — `../evidence/lab8/native-live-network.json`. Физический Ethernet и ZeroTier этим захватом не проверены. Снимки видимого окна относятся к прежней сборке.
+
+Проверка 09.12.2026: телефон в той же сети Wi-Fi получил ответ API по адресу компьютера при включённом Happ VPN. Снимок и параметры — `../evidence/lab8/phone-wifi-api.png` и `phone-wifi-api.json`. Обе машины состоят в сети ZeroTier, и Windows видит телефон как peer, но HTTP-запрос через виртуальный адрес ZeroTier с телефона пока не подтверждён.

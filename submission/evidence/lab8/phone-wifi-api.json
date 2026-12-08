@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-09",
+  "connection": "same Wi-Fi LAN",
+  "apiVisibleOnPhone": true,
+  "modelName": "LG HG2 18650",
+  "capacityMah": 3000,
+  "nominalVoltageV": 3.6,
+  "happVpnEnabled": true,
+  "zeroTierPeerObserved": true,
+  "zeroTierDirectHttpVerified": false,
+  "screenshot": "phone-wifi-api.png"
+}
